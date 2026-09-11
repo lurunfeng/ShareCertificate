@@ -40,6 +40,8 @@ holdings = {
     "002400": {"name": "省广集团", "buy_price": 7.2071, "shares": 2000},
     "002607": {"name": "中公教育", "buy_price": 2.0821, "shares": 5000},
     "000620": {"name": "盈新发展", "buy_price": 3.4034, "shares": 4000},
+    "301117": {"name": "ST佳缘", "buy_price": 14.00, "shares": 0},
+    "601212": {"name": "白银有色", "buy_price": 14.00, "shares": 0},
 }
 my_codes = list(holdings.keys())
 
